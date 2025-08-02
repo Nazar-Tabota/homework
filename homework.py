@@ -1,0 +1,6 @@
+name = input("як тебе звати?")
+subject = input("який в тебе улюблений предмет в школі?")
+score = input("який в тебе бал по ньому?")
+print(f"учень - {name}")
+print(f"улюблений предмет - {subject}")
+print(f"бал - {score}")
